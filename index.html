@@ -1,3 +1,13 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="manifest" href="manifest.json">
+    <title>Handleliste</title>
+</head>
+<body>
 <fieldset id="registrering">
     <legend>Ny vare</legend>
     <label for="navn">Navn:</label>
@@ -21,3 +31,10 @@
     </table>
 </fieldset>
 <script src = "oppgave5.js"> </script> <!-- kobler sammmen html og javascript -->
+<script>
+    if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("./service-worker.js");
+    }
+</script>
+</body>
+</html>
