@@ -1,4 +1,4 @@
-const CACHE_NAME = "handleliste-v1";
+const CACHE_NAME = "handleliste-v2";
 
 self.addEventListener("install", event => {
     event.waitUntil(
